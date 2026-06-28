@@ -1,0 +1,4 @@
+[console_scripts]
+migrate = alembic:main
+serve = app.main:start
+worker = workers.consumer:start
